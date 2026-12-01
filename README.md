@@ -70,3 +70,8 @@ Usa el Microsoft Edge que ya trae Windows; no hace falta descargar otro navegado
 | `app/services.py` | Importación y registro de facturas |
 | `app/export.py` | Resumen en Excel |
 | `app/ui/` | Interfaz (tema, iconos, pantallas) |
+
+## Licencia
+
+[MIT](LICENSE): puedes usar, copiar, modificar y distribuir este código libremente, conservando el
+aviso de copyright. Se ofrece «tal cual», sin garantía.
