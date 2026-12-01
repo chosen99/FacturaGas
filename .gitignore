@@ -1,0 +1,20 @@
+# Entorno virtual de Python
+.venv/
+venv/
+
+# Compilados de Python
+__pycache__/
+*.py[cod]
+
+# Datos personales de cada usuario: NUNCA subir
+#   datos/      -> configuración fiscal (RFC), base de datos, fotos de tickets, sesión del navegador
+#   Facturas/   -> XML y PDF descargados
+datos/
+Facturas/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
